@@ -1,0 +1,4 @@
+communication_id,customer_name,email,order_id,communication_type,channel,subject,message_preview,status,sent_at
+1,Jane Smith,jane@example.com,1,ORDER_RECEIVED,email,Your Loaded Plate order is confirmed!,"Hi Jane, we received your order for 10 meals...",DRAFT,
+2,Marcus Johnson,marcus@example.com,2,PAYMENT_LINK,email,Payment for your Loaded Plate order,"Hi Marcus, here is your payment link...",DRAFT,
+3,Priya Patel,priya@example.com,3,ORDER_RECEIVED,email,Your Loaded Plate order is confirmed!,"Hi Priya, we received your order for 8 meals...",DRAFT,

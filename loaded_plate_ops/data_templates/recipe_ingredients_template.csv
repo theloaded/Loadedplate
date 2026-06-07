@@ -1,0 +1,13 @@
+recipe_ingredient_id,recipe_id,ingredient_id,raw_amount_per_serving,raw_unit,cooked_amount_per_serving,cooked_unit,unit_conversion_notes,required_or_optional,sauce_or_spice_component,scaling_rule,prep_state
+1,1,1,8,oz,6,oz,Cook loss ~25%,required,FALSE,linear,raw
+2,1,3,6,oz,6,oz,,required,FALSE,linear,cooked
+3,1,4,4,oz,4,oz,,required,FALSE,linear,steamed
+4,1,5,0.5,tbsp,0.5,tbsp,,required,FALSE,linear,raw
+5,2,2,6,oz,5,oz,Cook loss ~15%,required,FALSE,linear,raw
+6,2,3,4,oz,4,oz,,optional,FALSE,linear,cooked
+7,2,4,6,oz,6,oz,,required,FALSE,linear,raw
+8,3,6,5,oz,5,oz,,required,FALSE,linear,cooked
+9,3,1,5,oz,4,oz,,required,FALSE,linear,raw
+10,3,5,0.5,tbsp,0.5,tbsp,,required,FALSE,linear,raw
+11,4,1,8,oz,6,oz,,required,FALSE,linear,raw
+12,4,4,6,oz,5,oz,,required,FALSE,linear,roasted

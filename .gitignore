@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# Environment & secrets
+.env
+*.env.local
+*.env.production
+credentials.json
+token.json
+service_account.json
+*_service_account.json
+client_secret*.json
+oauth_token*.json
+
+# Database (local data — never commit)
+*.db
+*.sqlite
+*.sqlite3
+data/loaded_plate.db
+
+# Logs
+logs/
+*.log
+processing_errors.log
+
+# Customer data & receipts (never commit)
+data/photos/
+data/labels/
+data/exports/
+data/backups/
+*.receipt.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Windows
+*.lnk
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary
+*.tmp
+*.bak
+*.orig
+tmp/

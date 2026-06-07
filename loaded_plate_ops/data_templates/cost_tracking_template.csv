@@ -1,0 +1,6 @@
+cost_entry_id,date,vendor,category,item_description,amount,sales_tax,payment_method,receipt_id,tax_category,estimated_or_confirmed,notes
+1,2025-01-13,Costco,ingredient,Chicken Breast 20lb,90.00,0.00,Debit Card,1,food_ingredient,CONFIRMED,
+2,2025-01-13,Costco,ingredient,Salmon Fillet 10lb,80.00,0.00,Debit Card,1,food_ingredient,CONFIRMED,
+3,2025-01-13,Walmart,ingredient,Brown Rice 25lb,20.00,0.00,Debit Card,2,food_ingredient,CONFIRMED,
+4,2025-01-13,Amazon,packaging,Meal Prep Containers 200ct,90.00,7.43,Debit Card,3,packaging,CONFIRMED,Sales tax on non-food
+5,2025-01-13,Amazon,packaging,Insulated Delivery Bags 10ct,25.00,2.06,Debit Card,3,packaging,CONFIRMED,

@@ -1,0 +1,4 @@
+mileage_id,trip_date,trip_type,business_purpose,driver_name,vehicle_name,starting_location,ending_location,odometer_start,odometer_end,estimated_miles,actual_miles,mileage_source,round_trip,mileage_rate,estimated_deduction_value,confirmed_deduction_value,confirmation_status,notes
+1,2025-01-14,DELIVERY,Tuesday delivery route,Owner,Honda CR-V,Home,Home,45123,,28.5,,MANUAL_ENTRY,TRUE,0.67,19.10,,PROPOSED,12 stops
+2,2025-01-15,GROCERY,Weekly grocery run Costco and Walmart,Owner,Honda CR-V,Home,Costco,45151,,22.0,,MANUAL_ENTRY,TRUE,0.67,14.74,,PROPOSED,
+3,2025-01-17,DELIVERY,Friday delivery route,Owner,Honda CR-V,Home,Home,45173,,35.0,,MANUAL_ENTRY,TRUE,0.67,23.45,,PROPOSED,15 stops

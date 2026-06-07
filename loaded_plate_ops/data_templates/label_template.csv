@@ -1,0 +1,6 @@
+label_id,order_id,customer_display,meal_name,calorie_size,macro_notes,sauce_spice,substitutions,allergens,delivery_day,storage_notes,lot_number,label_type
+1,1,J.S.,Grilled Chicken & Rice,large,,Teriyaki,,,Tuesday,Refrigerate up to 4 days,,MEAL
+2,1,J.S.,Salmon Power Bowl,large,,,,,Tuesday,Refrigerate up to 3 days,,MEAL
+3,1,Jane Smith,10 meals - delivery,,,,,,Tuesday,,,PACKING
+4,2,M.J.,Turkey Meatball Pasta,standard,,no nuts,,,Wednesday,Refrigerate up to 4 days,,MEAL
+5,2,Marcus Johnson,5 meals - pickup,,,,,,Wednesday,,,PACKING

@@ -1,0 +1,9 @@
+packaging_id,item_name,category,current_quantity,par_level,unit_cost,supplier,reorder_link,notes
+1,Meal Prep Container 32oz,container,200,100,0.45,Amazon,,BPA-free microwave safe
+2,Meal Prep Container 48oz,container,100,50,0.55,Amazon,,Large size for big portions
+3,Delivery Bag (insulated),bag,50,25,2.50,Restaurant Supply,,16x14x12 insulated
+4,Sauce Cup 2oz,cup,500,200,0.08,Restaurant Supply,,Leak-proof lid included
+5,Meal Label Sheet (8.5x11),label,50,20,0.15,Avery,,Avery 5163 format 10-up
+6,Packing Tape,misc,10,5,3.00,Walmart,,Brown tape rolls
+7,Sharpie Markers,misc,5,3,1.50,Walmart,,For writing on bags
+8,Deli Paper,misc,500,200,0.02,Restaurant Supply,,Wrapping and lining

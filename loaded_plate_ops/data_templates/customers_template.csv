@@ -1,0 +1,4 @@
+customer_id,name,email,phone,default_delivery_address,delivery_notes,pickup_preference,dietary_notes,allergies,customer_status
+1,Jane Smith,jane@example.com,555-111-2222,"123 Oak St, Springfield TX 75001",Leave at door,,none,none,ACTIVE
+2,Marcus Johnson,marcus@example.com,555-333-4444,,,"Pickup after 4pm",none,tree nuts,ACTIVE
+3,Priya Patel,priya@example.com,555-555-6666,"456 Elm Ave, Austin TX 78701",Ring doorbell,,gluten-free preferred,gluten,ACTIVE

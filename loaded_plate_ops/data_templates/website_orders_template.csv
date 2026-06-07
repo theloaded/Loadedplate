@@ -1,0 +1,4 @@
+website_order_id,google_sheet_row_id,customer_name,email,phone,delivery_or_pickup,delivery_address,county,delivery_day,meals_selected,order_size,calorie_size,macro_requests,sauces,spice_level,substitutions,allergies,customer_notes,payment_type,payment_status
+ORD-001,ROW-1,Jane Smith,jane@example.com,555-111-2222,DELIVERY,"123 Oak St, Springfield, TX 75001",Williamson,Tuesday,"Grilled Chicken & Rice x5, Salmon Power Bowl x5",10,large,,Teriyaki sauce,medium,,none,,Venmo,PAID
+ORD-002,ROW-2,Marcus Johnson,marcus@example.com,555-333-4444,PICKUP,,,,Turkey Meatball Pasta x5,5,standard,,,mild,no nuts,tree nuts,Please double-bag sauce,Cash,UNPAID
+ORD-003,ROW-3,Priya Patel,priya@example.com,555-555-6666,DELIVERY,"456 Elm Ave, Austin, TX 78701",Travis,Friday,"BBQ Beef & Sweet Potato x4, Grilled Chicken & Rice x4",8,large,high protein,Ranch,mild,no gluten in sauce,gluten,,,Zelle,PAID

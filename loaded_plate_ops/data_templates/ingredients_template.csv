@@ -1,0 +1,11 @@
+ingredient_id,ingredient_name,category,inventory_unit,purchase_unit,conversion_factor,preferred_store,estimated_unit_cost,sales_tax_category,storage_type,shelf_life_days,allergen_flag,notes
+1,Chicken Breast,protein,lb,lb,1.0,Costco,4.50,food,refrigerated,5,,Boneless skinless
+2,Salmon Fillet,protein,lb,lb,1.0,Costco,8.00,food,refrigerated,3,,Fresh or frozen
+3,Brown Rice,grain,lb,lb,1.0,Sam's Club,0.80,food,dry,365,,Dry uncooked
+4,Mixed Vegetables,produce,lb,lb,1.0,Walmart,1.50,food,refrigerated,5,,Seasonal blend
+5,Olive Oil,pantry,oz,bottle,128.0,Walmart,0.25,food,dry,730,,1 bottle = 128 oz
+6,Pasta,grain,lb,lb,1.0,Walmart,0.90,food,dry,365,,Penne or rotini
+7,BBQ Sauce,sauce,oz,bottle,16.0,Walmart,0.15,food,refrigerated,90,,Check allergens
+8,Ranch Dressing,sauce,oz,bottle,16.0,Walmart,0.20,food,refrigerated,60,,Contains dairy
+9,Teriyaki Sauce,sauce,oz,bottle,16.0,Sam's Club,0.12,food,refrigerated,90,,Check sodium
+10,Sweet Potato,produce,lb,lb,1.0,Walmart,1.20,food,dry,14,,

@@ -1,0 +1,5 @@
+recipe_id,meal_name,active_status,menu_week,yield_servings,default_calorie_size,supported_calorie_sizes,allergens,prep_notes,cook_notes,assembly_notes,storage_notes,reheating_notes,label_notes
+1,Grilled Chicken & Rice,TRUE,2025-W03,1,standard,"standard,large",none,Trim and marinate chicken 30 min,Grill at 400F internal 165F,Portion rice first then top with chicken,Refrigerate up to 4 days,Microwave 2-3 min or reheat in pan,Contains: none
+2,Salmon Power Bowl,TRUE,2025-W03,1,standard,"standard,large",fish,Pat salmon dry before cooking,Bake 400F 12-15 min,Arrange bowl with grain base then salmon,Refrigerate up to 3 days,Microwave 1-2 min or eat cold,Contains: fish
+3,Turkey Meatball Pasta,TRUE,2025-W03,1,standard,"standard,large",gluten,Mix turkey with egg and breadcrumbs,Bake meatballs 375F 20 min,Toss pasta with sauce then add meatballs,Refrigerate up to 4 days,Microwave 2-3 min,Contains: gluten egg
+4,BBQ Beef & Sweet Potato,TRUE,2025-W03,1,standard,"standard,large",none,Season beef overnight if possible,Slow cook or braise 3-4 hours,Portion sweet potato then top with beef,Refrigerate up to 4 days,Microwave 3 min,Contains: none

@@ -1,0 +1,2 @@
+period_start,period_end,sales_total,sales_tax_collected,sales_tax_due_estimate,federal_income_tax_estimate,quarterly_tax_estimate,confirmed_expenses,estimated_expenses,status,notes
+2025-01-01,2025-03-31,3200.00,0.00,0.00,480.00,640.00,305.00,80.00,DRAFT,Q1 2025 estimate - update before filing

@@ -1,0 +1,11 @@
+inventory_item_id,ingredient_id,ingredient_name,current_quantity,unit,par_level,reorder_threshold,storage_location,expiration_date,best_by_date,notes
+1,1,Chicken Breast,15.0,lb,20.0,10.0,Refrigerator A,,2025-01-18,
+2,2,Salmon Fillet,8.0,lb,10.0,5.0,Refrigerator A,,2025-01-15,
+3,3,Brown Rice,30.0,lb,25.0,10.0,Dry Storage,,2025-12-01,
+4,4,Mixed Vegetables,12.0,lb,15.0,5.0,Refrigerator B,,2025-01-17,
+5,5,Olive Oil,64.0,oz,32.0,16.0,Dry Storage,,2026-01-01,
+6,6,Pasta,20.0,lb,15.0,5.0,Dry Storage,,2025-06-01,
+7,7,BBQ Sauce,32.0,oz,16.0,8.0,Pantry,,2025-08-01,
+8,8,Ranch Dressing,24.0,oz,16.0,8.0,Refrigerator B,,2025-04-01,
+9,9,Teriyaki Sauce,32.0,oz,16.0,8.0,Pantry,,2025-09-01,
+10,10,Sweet Potato,10.0,lb,10.0,5.0,Dry Storage,,2025-01-25,
